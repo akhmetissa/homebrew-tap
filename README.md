@@ -29,7 +29,7 @@ Then hold Cmd and press Tab. Settings are in the menu bar icon.
 
 From 1.0.4 on, WindowTab updates itself: it checks this tap at launch and once a day, runs
 `brew upgrade` when there's a new version and restarts in about a second. The check reads the
-cask's version and sends nothing else. Turn it off with **Update Automatically** in its menu.
+cask's version and sends nothing else. Turn it off with **Update Automatically** in its menu: it then shows **Update to …** in the menu when a new version is out, and installs only when you pick it. The menu also shows the installed version.
 
 To update by hand, or to get from an earlier version to 1.0.4:
 
