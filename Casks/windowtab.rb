@@ -1,6 +1,6 @@
 cask "windowtab" do
-  version "1.0.5"
-  sha256 "5ea8ab5892cc511e24d0659183391f68c34cf983f4ea65da70c9b0ca70880d33"
+  version "1.0.6"
+  sha256 "c94dd8273e00f81a3baddc9222817b2e0ad125036f45493009cf31f2a05f380d"
 
   url "https://github.com/akhmetissa/homebrew-tap/releases/download/v#{version}/WindowTab-#{version}.zip"
   name "WindowTab"
